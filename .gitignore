@@ -1,0 +1,44 @@
+# ── Arduino IDE ───────────────────────────────────────────────────
+# Compiled output
+*.elf
+*.bin
+*.hex
+*.map
+
+# Arduino build cache
+build/
+.arduino15/
+
+# ── KiCad ─────────────────────────────────────────────────────────
+# Auto-generated files
+*.kicad_prl
+*-backups/
+_autosave-*
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# KiCad fab outputs (regenerate from source)
+gerbers/
+*.gbr
+*.drl
+*.pos
+*.rpt
+
+# KiCad temp files
+fp-info-cache
+
+# ── OS ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editors ───────────────────────────────────────────────────────
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Misc ──────────────────────────────────────────────────────────
+*.log
+*.tmp
